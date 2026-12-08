@@ -1,0 +1,3 @@
+
+# Install reviewed dependencies from package-lock.json; do not commit vendor copies.
+node_modules/

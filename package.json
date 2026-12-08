@@ -1,0 +1,9 @@
+{
+  "name": "movies-api-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native HTTPS request examples; the web application is in MoviesSearchApp.",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
